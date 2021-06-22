@@ -98,21 +98,21 @@ geth attach
 
 12.Annexe de commande pour la blockchain : 
 ```js
-	voir tout les accounts dans la blockchain :
+	// voir tout les accounts dans la blockchain :
 	eth.accounts
 
-	Pour voir ce que chaque compte possède :
+	// Pour voir ce que chaque compte possède :
 	eth.getBalance(eth.accounts[0])
 
-	Pour convertir en ether :
+	// Pour convertir en ether :
 	web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")
 
-	stoper de miner :
+	// stoper de miner :
 	miner.stop()
 
-	redémarrer le minage :
+	// redémarrer le minage :
 	miner.start()
 
-	faire des transaction au compte 1 :
+	// faire des transaction au compte 1 :
 	eth.sendTransaction({from: eth.coinbase, to: eth.accounts[1], value: web3.toWei(10, "ether")})
 ```

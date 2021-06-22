@@ -92,7 +92,9 @@ INFO [06-22|11:16:30.064] 🔨 mined potential block                  number=890
 
 11. Ouvrez un nouveau terminal et tapez la commande suivante pour effectuer la connexion entre la console Javascript et la blockchain :
 
-> geth attach
+```console
+geth attach
+```
 
 12.Annexe de commande pour la blockchain : 
 ```js
